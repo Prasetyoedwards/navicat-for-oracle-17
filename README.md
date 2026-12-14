@@ -69,3 +69,4 @@ The sync wizard compares source and target objects, shows you a script preview o
 Navicat is a trademark of its respective owner. Oracle is a registered trademark of Oracle Corporation. This page is an independent quick-start reference and is not affiliated with or endorsed by either company.
 
 <!-- m:0898cdd81a -->
+
